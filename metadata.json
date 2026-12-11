@@ -1,0 +1,6 @@
+{
+  "name": "Fitness Forum",
+  "description": "18+ interactive weight gain and weight loss planner with personalized calorie targets, daily timetables, diet charts, and animated exercise routines.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

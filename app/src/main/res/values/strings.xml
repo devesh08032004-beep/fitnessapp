@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Fitness Forum</string>
+    <string name="tagline_adult_only">18+ Personalized Fitness &amp; Nutrition</string>
+    <string name="age_gate_title">Adults Only (18+)</string>
+    <string name="age_gate_message">Fitness Forum calorie targets, structured diet charts, and high-intensity exercise routines are designed strictly for adults aged 18 and older.</string>
+    <string name="weight_gain_title">Weight Gain</string>
+    <string name="weight_loss_title">Weight Loss</string>
+</resources>
